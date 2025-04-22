@@ -1,27 +1,27 @@
 <div align="center">
 
-  <img src="https://github.com/itsPeetah/polimi-mdproject-2024-teachme/blob/main/assets/teachme-logo.png" alt="logo" width="200" height="auto" />
+  <img src="https://github.com/paolopertino/TeachME/blob/main/assets/teachme-logo.png" alt="logo" width="200" height="auto" />
   <h1>TeachMe Wiki</h1>
    
 <!-- Badges -->
 <p>
-  <a href="https://github.com/itsPeetah/polimi-mdproject-2024-teachme/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/itsPeetah/polimi-mdproject-2024-teachme" alt="Contributors" />
+  <a href="https://github.com/paolopertino/TeachME/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/paolopertino/TeachME" alt="Contributors" />
   </a>
   <a href="">
-    <img src="https://img.shields.io/github/last-commit/itsPeetah/polimi-mdproject-2024-teachme" alt="last update" />
+    <img src="https://img.shields.io/github/last-commit/paolopertino/TeachME" alt="last update" />
   </a>
-  <a href="https://github.com/itsPeetah/polimi-mdproject-2024-teachme/network/members">
-    <img src="https://img.shields.io/github/forks/itsPeetah/polimi-mdproject-2024-teachme" alt="forks" />
+  <a href="https://github.com/paolopertino/TeachME/network/members">
+    <img src="https://img.shields.io/github/forks/paolopertino/TeachME" alt="forks" />
   </a>
-  <a href="https://github.com/itsPeetah/polimi-mdproject-2024-teachme/stargazers">
-    <img src="https://img.shields.io/github/stars/itsPeetah/polimi-mdproject-2024-teachme" alt="stars" />
+  <a href="https://github.com/paolopertino/TeachME/stargazers">
+    <img src="https://img.shields.io/github/stars/paolopertino/TeachME" alt="stars" />
   </a>
-  <a href="https://github.com/itsPeetah/polimi-mdproject-2024-teachme/issues/">
-    <img src="https://img.shields.io/github/issues/itsPeetah/polimi-mdproject-2024-teachme" alt="open issues" />
+  <a href="https://github.com/paolopertino/TeachME/issues/">
+    <img src="https://img.shields.io/github/issues/paolopertino/TeachME" alt="open issues" />
   </a>
-  <a href="https://github.com/itsPeetah/polimi-mdproject-2024-teachme/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/itsPeetah/polimi-mdproject-2024-teachme.svg" alt="license" />
+  <a href="https://github.com/paolopertino/TeachME/blob/master/LICENSE">
+    <img src="https://img.shields.io/github/license/paolopertino/TeachME.svg" alt="license" />
   </a>
 </p>
 </div>
@@ -48,13 +48,13 @@ TEACHme aims to address these challenges by providing accessible and cost-effect
 | [![][installation-logo]][installation-link]  | [![][running-logo]][running-link] | [![][endpoints-logo]][endpoints-link] | [![][db-logo]][db-link] |  [![][report-logo]][report-link] |
 |           Installation steps                 |     Running the application       | Detailed documentation of the backend endpoints | Our database structure |           Project report  |        
 
-[installation-logo]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/blob/main/assets/wiki_logo.gif
-[installation-link]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/wiki/Installation
-[running-logo]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/blob/main/assets/run_icon.gif
-[running-link]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/wiki/Running
-[endpoints-logo]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/blob/main/assets/api_logo.gif
-[endpoints-link]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/wiki/Endpoints-Documentation
-[db-logo]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/blob/main/assets/db_logo.gif
-[db-link]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/wiki/Database--structure
-[report-logo]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/blob/main/assets/report_logo.gif
-[report-link]: https://github.com/itsPeetah/polimi-mdproject-2024-teachme/tree/main/docs
+[installation-logo]: https://github.com/paolopertino/TeachME/blob/main/assets/wiki_logo.gif
+[installation-link]: https://github.com/paolopertino/TeachME/wiki/Installation
+[running-logo]: https://github.com/paolopertino/TeachME/blob/main/assets/run_icon.gif
+[running-link]: https://github.com/paolopertino/TeachME/wiki/Running
+[endpoints-logo]: https://github.com/paolopertino/TeachME/blob/main/assets/api_logo.gif
+[endpoints-link]: https://github.com/paolopertino/TeachME/wiki/Endpoints-Documentation
+[db-logo]: https://github.com/paolopertino/TeachME/blob/main/assets/db_logo.gif
+[db-link]: https://github.com/paolopertino/TeachME/wiki/Database--structure
+[report-logo]: https://github.com/paolopertino/TeachME/blob/main/assets/report_logo.gif
+[report-link]: https://github.com/paolopertino/TeachME/tree/main/docs
